@@ -7,6 +7,9 @@ node_modules
 .cdk.staging
 cdk.out
 
+# variable
+.env
+
 # temp
 docker-compose.yml
 init-insert-local-dynamodb.sh
