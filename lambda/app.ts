@@ -35,6 +35,10 @@ app.get("/", (c) => {
   return c.text("Hello Hono Todo APP!");
 });
 
+app.get("/test", (c) => {
+  return c.text("Hello test path!");
+});
+
 /*
 / TodoAppのサンプルエンドポイント
 */

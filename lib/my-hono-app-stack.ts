@@ -19,7 +19,7 @@ export class MyHonoAppStack extends cdk.Stack {
     });
 
     const fnUrl = fn.addFunctionUrl({
-      authType: lambda.FunctionUrlAuthType.NONE,
+      authType: lambda.FunctionUrlAuthType.AWS_IAM,
     });
 
     new cdk.CfnOutput(this, "lambdaUrl", {
